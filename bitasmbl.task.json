@@ -1,0 +1,33 @@
+{
+  "branch": "bitasmbl/evaluations/ff5a1d91-25da-447f-904e-340f077e0c60-28/11/2026-project-evaluation-Bitasmbl_i-wanna-move_771_88_85",
+  "files": [
+    {
+      "file": "frontend/src/app/hooks/hookMyAss.ts",
+      "fileActivity": {
+        "editEvents": 12,
+        "activeDurationSec": 228,
+        "idleBreaks": 6,
+        "editIntervals": {
+          "averageSec": 5569.333333333334,
+          "medianSec": 415,
+          "rapidEdits": 2,
+          "pauses": 6,
+          "longPauses": 3
+        },
+        "diffStats": {
+          "linesAdded": 14,
+          "linesDeleted": 13
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}

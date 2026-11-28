@@ -1,0 +1,33 @@
+{
+  "branch": "bitasmbl/evaluations/57e50550-c94b-4fbd-9271-c8ce84e83a22-28/11/2026-project-evaluation-Bitasmbl_nestbabybaby_05a_88_86",
+  "files": [
+    {
+      "file": "frontend/src/app/hooks/hookMyAss.ts",
+      "fileActivity": {
+        "editEvents": 19,
+        "activeDurationSec": 358,
+        "idleBreaks": 10,
+        "editIntervals": {
+          "averageSec": 4931.315789473683,
+          "medianSec": 386,
+          "rapidEdits": 2,
+          "pauses": 10,
+          "longPauses": 6
+        },
+        "diffStats": {
+          "linesAdded": 14,
+          "linesDeleted": 13
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}

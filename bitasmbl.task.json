@@ -1,0 +1,94 @@
+{
+  "branch": "bitasmbl/evaluations/9b855ced-426e-4fda-af87-47254efaf12a-29/11/2026-940-0/3",
+  "projectApplicationId": 88,
+  "projectApplicationLinkedRepoId": 85,
+  "files": [
+    {
+      "file": "frontend/src/features/planner/data.ts",
+      "requirementId": 940,
+      "fileActivity": {
+        "editEvents": 2,
+        "activeDurationSec": 73,
+        "idleBreaks": 0,
+        "editIntervals": {
+          "averageSec": 36.5,
+          "medianSec": 73,
+          "rapidEdits": 0,
+          "pauses": 0,
+          "longPauses": 0
+        },
+        "diffStats": {
+          "linesAdded": 136,
+          "linesDeleted": 1
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "a4d294301ed893de1756194f14d5f5a69df862fe",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/src/features/planner/plannerLayout.tsx",
+      "requirementId": 940,
+      "fileActivity": {
+        "editEvents": 2,
+        "activeDurationSec": 33,
+        "idleBreaks": 0,
+        "editIntervals": {
+          "averageSec": 16.5,
+          "medianSec": 33,
+          "rapidEdits": 0,
+          "pauses": 0,
+          "longPauses": 0
+        },
+        "diffStats": {
+          "linesAdded": 84,
+          "linesDeleted": 1
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "e3493f0a4bb3ec1c32901ef5d5c251cc763e87c6",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/src/features/planner/statCard.tsx",
+      "requirementId": 940,
+      "fileActivity": {
+        "editEvents": 2,
+        "activeDurationSec": 10,
+        "idleBreaks": 0,
+        "editIntervals": {
+          "averageSec": 5,
+          "medianSec": 10,
+          "rapidEdits": 1,
+          "pauses": 0,
+          "longPauses": 0
+        },
+        "diffStats": {
+          "linesAdded": 24,
+          "linesDeleted": 1
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "bdb49cb5cf2187bb465e36e6db93828e0b6e4fae",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}

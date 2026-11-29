@@ -1,0 +1,63 @@
+{
+  "branch": "bitasmbl/evaluations/75769ed3-0b04-4dbc-a9a1-de306e3dc70c-29/11/2026-project-evaluation-Bitasmbl_nestbabybaby_05a_88_86",
+  "projectApplicationId": 88,
+  "projectApplicationLinkedRepoId": 86,
+  "files": [
+    {
+      "file": "frontend/src/app/hooks/hookMyAss.ts",
+      "fileActivity": {
+        "editEvents": 24,
+        "activeDurationSec": 374,
+        "idleBreaks": 14,
+        "editIntervals": {
+          "averageSec": 5951.624999999999,
+          "medianSec": 487,
+          "rapidEdits": 2,
+          "pauses": 14,
+          "longPauses": 9
+        },
+        "diffStats": {
+          "linesAdded": 16,
+          "linesDeleted": 14
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "55e19f762b83af0db5410b2f4077d15e507c7513",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/src/app/hooks/useMyHook.ts",
+      "fileActivity": {
+        "editEvents": 7,
+        "activeDurationSec": 51,
+        "idleBreaks": 3,
+        "editIntervals": {
+          "averageSec": 6951.5714285714275,
+          "medianSec": 1631.5,
+          "rapidEdits": 1,
+          "pauses": 3,
+          "longPauses": 3
+        },
+        "diffStats": {
+          "linesAdded": 15,
+          "linesDeleted": 9
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "297e7e544735db0fb64d208edfa0dd6a9232c481",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}

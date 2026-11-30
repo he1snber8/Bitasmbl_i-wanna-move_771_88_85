@@ -1,75 +1,19 @@
 {
-  "branch": "bitasmbl/evaluations/5c33dc02-e1aa-4860-85f6-65a926e21b0f-30/11/2026-project-evaluation-Bitasmbl_i-wanna-move_771_88_85",
+  "branch": "bitasmbl/evaluations/7b81efcf-c7e1-48e8-9afc-21ae4c69f1c8-30/11/2026-project-evaluation-Bitasmbl_i-wanna-move_771_88_85",
   "projectApplicationId": 88,
   "projectApplicationLinkedRepoId": 85,
   "files": [
     {
-      "file": "frontend/src/app/hooks/hookMyAss.ts",
-      "fileActivity": {
-        "editEvents": 36,
-        "activeDurationSec": 993,
-        "idleBreaks": 18,
-        "editIntervals": {
-          "averageSec": 7465.138888888887,
-          "medianSec": 116999,
-          "rapidEdits": 2,
-          "pauses": 18,
-          "longPauses": 13
-        },
-        "diffStats": {
-          "linesAdded": 17,
-          "linesDeleted": 14
-        },
-        "sourceHints": {
-          "possiblePaste": false,
-          "suspiciousJump": false
-        }
-      },
-      "fileData": {
-        "blobSha": "55e19f762b83af0db5410b2f4077d15e507c7513",
-        "mode": "100644",
-        "type": "blob"
-      }
-    },
-    {
-      "file": "frontend/src/app/hooks/useMyHook.ts",
-      "fileActivity": {
-        "editEvents": 19,
-        "activeDurationSec": 670,
-        "idleBreaks": 7,
-        "editIntervals": {
-          "averageSec": 9187.736842105263,
-          "medianSec": 116999,
-          "rapidEdits": 1,
-          "pauses": 7,
-          "longPauses": 7
-        },
-        "diffStats": {
-          "linesAdded": 20,
-          "linesDeleted": 9
-        },
-        "sourceHints": {
-          "possiblePaste": false,
-          "suspiciousJump": false
-        }
-      },
-      "fileData": {
-        "blobSha": "297e7e544735db0fb64d208edfa0dd6a9232c481",
-        "mode": "100644",
-        "type": "blob"
-      }
-    },
-    {
       "file": "frontend/src/features/planner/data.ts",
       "requirementId": 940,
       "fileActivity": {
-        "editEvents": 3,
-        "activeDurationSec": 75,
+        "editEvents": 2,
+        "activeDurationSec": 13,
         "idleBreaks": 0,
         "editIntervals": {
-          "averageSec": 25,
-          "medianSec": 37.5,
-          "rapidEdits": 1,
+          "averageSec": 6.5,
+          "medianSec": 43,
+          "rapidEdits": 0,
           "pauses": 0,
           "longPauses": 0
         },
@@ -83,7 +27,7 @@
         }
       },
       "fileData": {
-        "blobSha": "a4d294301ed893de1756194f14d5f5a69df862fe",
+        "blobSha": "9757f4af8c8c7b093650f5998283f2c1e10e985a",
         "mode": "100644",
         "type": "blob"
       }
@@ -93,17 +37,17 @@
       "requirementId": 940,
       "fileActivity": {
         "editEvents": 2,
-        "activeDurationSec": 33,
+        "activeDurationSec": 22,
         "idleBreaks": 0,
         "editIntervals": {
-          "averageSec": 16.5,
+          "averageSec": 11,
           "medianSec": 33,
           "rapidEdits": 0,
           "pauses": 0,
           "longPauses": 0
         },
         "diffStats": {
-          "linesAdded": 84,
+          "linesAdded": 82,
           "linesDeleted": 1
         },
         "sourceHints": {
@@ -112,7 +56,7 @@
         }
       },
       "fileData": {
-        "blobSha": "e3493f0a4bb3ec1c32901ef5d5c251cc763e87c6",
+        "blobSha": "c24a96958a279d0e85c556c18bdc08aa18bff280",
         "mode": "100644",
         "type": "blob"
       }
@@ -122,18 +66,18 @@
       "requirementId": 940,
       "fileActivity": {
         "editEvents": 2,
-        "activeDurationSec": 10,
+        "activeDurationSec": 19,
         "idleBreaks": 0,
         "editIntervals": {
-          "averageSec": 5,
-          "medianSec": 10,
-          "rapidEdits": 1,
+          "averageSec": 9.5,
+          "medianSec": 19,
+          "rapidEdits": 0,
           "pauses": 0,
           "longPauses": 0
         },
         "diffStats": {
-          "linesAdded": 24,
-          "linesDeleted": 1
+          "linesAdded": 26,
+          "linesDeleted": 2
         },
         "sourceHints": {
           "possiblePaste": false,
@@ -141,7 +85,7 @@
         }
       },
       "fileData": {
-        "blobSha": "bdb49cb5cf2187bb465e36e6db93828e0b6e4fae",
+        "blobSha": "c7328366b61e80837ac1bc591b59003f1b0b50d3",
         "mode": "100644",
         "type": "blob"
       }

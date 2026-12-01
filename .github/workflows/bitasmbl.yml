@@ -64,7 +64,7 @@ jobs:
 
           RESPONSE=$(curl -s \
             -w "\n%{http_code}" \
-            -X PUT https://b8bf-176-221-143-53.ngrok-free.app/projects/application-repo-init-complete \
+            -X PUT https://407d-176-221-143-53.ngrok-free.app/projects/application-repo-init-complete \
             -H "Content-Type: application/json" \
             -d "$PAYLOAD")
 
@@ -108,7 +108,7 @@ jobs:
         run: |
           RESPONSE=$(curl -s \
             -w "\n%{http_code}" \
-            -X POST https://b8bf-176-221-143-53.ngrok-free.app/users/check-token-validity \
+            -X POST https://407d-176-221-143-53.ngrok-free.app/users/check-token-validity \
             -H "Content-Type: application/json" \
             -H "Authorization: Bearer $BITASMBL_TOKEN"
           )
@@ -178,7 +178,7 @@ jobs:
 
           RESPONSE=$(curl -s \
             -w "\n%{http_code}" \
-            -X POST "https://b8bf-176-221-143-53.ngrok-free.app/projects/evaluate-project-units-new" \
+            -X POST "https://407d-176-221-143-53.ngrok-free.app/projects/evaluate-project-units-new" \
             -H "Content-Type: application/json" \
             -H "Authorization: Bearer $BITASMBL_TOKEN" \
             -d "$PAYLOAD")
@@ -223,7 +223,7 @@ jobs:
         run: |
           RESPONSE=$(curl -s \
             -w "\n%{http_code}" \
-            -X POST https://b8bf-176-221-143-53.ngrok-free.app/users/check-token-validity \
+            -X POST https://407d-176-221-143-53.ngrok-free.app/users/check-token-validity \
             -H "Content-Type: application/json" \
             -H "Authorization: Bearer $BITASMBL_TOKEN"
           )
@@ -283,7 +283,7 @@ jobs:
 
           RESPONSE=$(curl -s \
             -w "\n%{http_code}" \
-            -X POST "https://b8bf-176-221-143-53.ngrok-free.app/projects/evaluate-project-new" \
+            -X POST "https://407d-176-221-143-53.ngrok-free.app/projects/evaluate-project-new" \
             -H "Content-Type: application/json" \
             -H "Authorization: Bearer $BITASMBL_TOKEN" \
             -d "$PAYLOAD")
